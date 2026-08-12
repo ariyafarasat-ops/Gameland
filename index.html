@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>گیم‌لند | بازی و برنامه</title>
+
+<style>
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  font-family:Tahoma,Arial,sans-serif;
+  background:#080d1c;
+  color:#fff;
+}
+
+a{
+  text-decoration:none;
+  color:inherit;
+}
+
+.container{
+  width:92%;
+  max-width:1100px;
+  margin:auto;
+}
+
+/* نوار بالا */
+header{
+  position:sticky;
+  top:0;
+  z-index:10;
+  background:rgba(8,13,28,.95);
+  border-bottom:1px solid #252d48;
+}
+
+.nav{
+  min-height:70px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.logo{
+  font-size:24px;
+  font-weight:bold;
+  color:#7c8cff;
+}
+
+.logo span{
+  color:#55e6cf;
+}
+
+.menu{
+  display:flex;
+  gap:20px;
+  color:#cbd5e1;
+}
+
+.menu a:hover{
+  color:#7c8cff;
+}
+
+/* بنر */
+.hero{
+  padding:70px 0;
+  background:
+  radial-gradient(circle at 20% 20%,#263d86,transparent 35%),
+  radial-gradient(circle at 80% 30%,#075d55,transparent 30%);
+}
+
+.hero h1{
+  font-size:42px;
+  margin:0 0 15px;
+}
+
+.hero p{
+  color:#cbd5e1;
+  line-height:2;
+  max-width:650px;
+}
+
+.search{
+  display:flex;
+  gap:10px;
+  margin-top:25px;
+}
+
+.search input{
+  flex:1;
+  padding:15px;
+  border-radius:13px;
+  border:1px solid #303a5b;
+  background:#11182d;
+  color:white;
+  font-size:16px;
+}
+
+.button{
+  border:0;
+  background:#6878ff;
+  color:white;
+  padding:13px 20px;
+  border-radius:12px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+/* بخش‌ها */
+.section{
+  padding:45px 0;
+}
+
+.title{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:22px;
+}
+
+.title h2{
+  margin:0;
+}
+
+.tabs{
+  display:flex;
+  gap:8px;
+}
+
+.tab{
+  background:#151d35;
+  border:1px solid #2b3658;
+  color:#cbd5e1;
+  padding:9px 15px;
+  border-radius:10px;
+  cursor:pointer;
+}
+
+.tab.active{
+  background:#6878ff;
+  color:white;
+}
+
+/* کارت‌ها */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:18px;
+}
+
+.card{
+  background:#121a30;
+  border:1px solid #26304e;
+  border-radius:18px;
+  overflow:hidden;
+  transition:.2s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+  border-color:#6878ff;
+}
+
+.cover{
+  height:155px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size:60px;
+  background:linear-gradient(135deg,#263b73,#18213e);
+}
+
+.card-body{
+  padding:16px;
+}
+
+.card h3{
+  margin:0 0 8px;
+  font-size:18px;
+}
+
+.meta{
+  color:#94a3b8;
+  font-size:12px;
+  margin-bottom:12px;
+}
+
+.description{
+  color:#cbd5e1;
+  font-size:13px;
+  line-height:1.8;
+  min-height:48px;
+}
+
+.download{
+  display:block;
+  text-align:center;
+  margin-top:15px;
+}
+
+/* درباره */
+.about{
+  background:#10172b;
+  border:1px solid #252e4b;
+  border-radius:18px;
+  padding:25px;
+  line-height:2;
+  color:#cbd5e1;
+}
+
+/* پاورقی */
+footer{
+  margin-top:30px;
+  padding:30px;
+  text-align:center;
+  color:#94a3b8;
+  border-top:1px solid #252d48;
+}
+
+/* موبایل */
+@media(max-width:850px){
+  .grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .hero h1{
+    font-size:32px;
+  }
+
+  .menu{
+    display:none;
+  }
+}
+
+@media(max-width:520px){
+  .grid{
+    grid-template-columns:1fr;
+  }
+
+  .search{
+    flex-direction:column;
+  }
+
+  .title{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:15px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<div class="nav">
+
+<a href="#" class="logo">
+گیم<span>‌لند</span> 🎮
+</a>
+
+<nav class="menu">
+<a href="#games">بازی‌ها</a>
+<a href="#apps">برنامه‌ها</a>
+<a href="#about">درباره ما</a>
+</nav>
+
+</div>
+</div>
+</header>
+
+
+<section class="hero">
+
+<div class="container">
+
+<h1>دنیای بازی و برنامه 🚀</h1>
+
+<p>
+به گیم‌لند خوش آمدید؛
+مرجعی برای معرفی بازی‌ها و برنامه‌های اندرویدی.
+</p>
+
+<div class="search">
+
+<input
+id="search"
+type="text"
+placeholder="نام بازی یا برنامه را جستجو کنید..."
+>
+
+<button class="button" onclick="searchItems()">
+جستجو 🔎
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+
+<main class="container section">
+
+<div class="title">
+
+<h2 id="games">
+🔥 بازی‌های محبوب
+</h2>
+
+<div class="tabs">
+
+<button
+class="tab active"
+onclick="showCategory('all',this)">
+همه
+</button>
+
+<button
+class="tab"
+onclick="showCategory('game',this)">
+بازی‌ها
+</button>
+
+<button
+class="tab"
+onclick="showCategory('app',this)">
+برنامه‌ها
+</button>
+
+</div>
+
+</div>
+
+
+<div class="grid" id="items">
+
+
+<!-- Dude Theft Wars -->
+
+<article
+class="card"
+data-category="game"
+data-name="Dude Theft Wars">
+
+<div class="cover">
+🚗
+</div>
+
+<div class="card-body">
+
+<h3>
+Dude Theft Wars
+</h3>
+
+<div class="meta">
+بازی جهان‌باز · اندروید
+</div>
+
+<div class="description">
+یک بازی جهان‌باز سرگرم‌کننده با رانندگی،
+گشت‌وگذار و فعالیت‌های مختلف.
+</div>
+
+<a
+class="button download"
+href="https://play.google.com/store/apps/details?id=com.PoxelStudios.DudeTheftAuto"
+target="_blank"
+rel="noopener">
+صفحه رسمی بازی 🎮
+</a>
+
+</div>
+</article>
+
+
+<!-- بازی نمونه -->
+
+<article
+class="card"
+data-category="game"
+data-name="بازی نمونه">
+
+<div class="cover">
+🎮
+</div>
+
+<div class="card-body">
+
+<h3>
+بازی نمونه
+</h3>
+
+<div class="meta">
+نسخه 1.0 · 120 مگابایت
+</div>
+
+<div class="description">
+این کارت نمونه است و بعداً می‌توانی
+بازی خودت را جایگزین آن کنی.
+</div>
+
+<a class="button download" href="#">
+اطلاعات بازی
+</a>
+
+</div>
+</article>
+
+
+<!-- ماشین سواری -->
+
+<article
+class="card"
+data-category="game"
+data-name="ماشین سواری">
+
+<div class="cover">
+🏎️
+</div>
+
+<div class="card-body">
+
+<h3>
+ماشین‌سواری
+</h3>
+
+<div class="meta">
+نسخه 2.1 · 85 مگابایت
+</div>
+
+<div class="description">
+نمونه‌ای برای نمایش بازی‌های مسابقه‌ای
+در سایت گیم‌لند.
+</div>
+
+<a class="button download" href="#">
+اطلاعات بازی
+</a>
+
+</div>
+</article>
+
+
+<!-- برنامه -->
+
+<article
+class="card"
+data-category="app"
+data-name="برنامه نمونه">
+
+<div class="cover">
+📱
+</div>
+
+<div class="card-body">
+
+<h3>
+برنامه نمونه
+</h3>
+
+<div class="meta">
+نسخه 3.0 · 25 مگابایت
+</div>
+
+<div class="description">
+نمونه‌ای برای معرفی برنامه‌های اندرویدی.
+</div>
+
+<a class="button download" href="#">
+اطلاعات برنامه
+</a>
+
+</div>
+</article>
+
+
+</div>
+
+</main>
+
+
+<section class="container section" id="about">
+
+<div class="about">
+
+<h2>
+درباره گیم‌لند
+</h2>
+
+<p>
+گیم‌لند یک سایت برای معرفی بازی‌ها و برنامه‌هاست.
+این نسخه با HTML و CSS و JavaScript ساخته شده
+و روی موبایل و کامپیوتر قابل نمایش است.
+</p>
+
+<p>
+بعداً می‌توانیم امکانات بیشتری مثل امتیازدهی،
+جستجوی پیشرفته، صفحه اختصاصی هر بازی،
+تصاویر بازی و لینک دانلود اضافه کنیم.
+</p>
+
+</div>
+
+</section>
+
+
+<footer>
+
+© 2026 گیم‌لند 🎮
+<br>
+تمامی حقوق محفوظ است.
+
+</footer>
+
+
+<script>
+
+function showCategory(category,button){
+
+const cards=document.querySelectorAll('.card');
+
+document.querySelectorAll('.tab').forEach(function(tab){
+tab.classList.remove('active');
+});
+
+button.classList.add('active');
+
+cards.forEach(function(card){
+
+if(category==="all"){
+card.style.display="block";
+}
+
+else if(card.dataset.category===category){
+card.style.display="block";
+}
+
+else{
+card.style.display="none";
+}
+
+});
+
+}
+
+
+function searchItems(){
+
+const text=
+document.getElementById("search")
+.value
+.toLowerCase()
+.trim();
+
+const cards=document.querySelectorAll('.card');
+
+cards.forEach(function(card){
+
+const name=
+card.dataset.name.toLowerCase();
+
+if(name.includes(text)){
+card.style.display="block";
+}
+else{
+card.style.display="none";
+}
+
+});
+
+}
+
+</script>
+
+</body>
+</html>
